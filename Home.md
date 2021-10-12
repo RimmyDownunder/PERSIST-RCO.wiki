@@ -41,6 +41,8 @@ PERSIST records group information in the form of markers. This includes all side
 ### Credit:
 This mod would not function without the essential function 'fhcb_getEdenAngles', which came from Ian Banks from Foxhound International ( ianbanks@foxhound.international ). This function is his intellectual property and you will have to contact him in order to utilize it. As thanks, anyone from Foxhound International is free to do as they like with this mod, its scripts or modules.
 
+The map marker transferring utilizes a script originally written by Killhouse-Kid and then edited by LAxemann in order to copy polylines correctly as ArmA's default function for copying markers does not work with polylines.
+
 ### Recommendation:
 KP Cratefiller is a great script to use with persistence campaigns as it allows a logistics team to easily create and fill crates, even from templates. These crates can then be saved by PERSIST. [You can find that script here.](https://github.com/KillahPotatoes/KP-Cratefiller)
 
