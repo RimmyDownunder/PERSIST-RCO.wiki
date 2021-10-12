@@ -32,4 +32,4 @@ This will run the Detailed Load using PERSIST and update anything specified, suc
 > 6: If the Detailed Load will apply to players who join while the mission is in progress. `<BOOLEAN>`
 
 
-`[[_budgetChoicePass,_vehicleLoadChoicePass,_playerLoadoutChoicePass,_medicalLoadChoicePass,_hungerLoadChoicePass,_markerLoadChoicePass,_JIPChoice],"RCOP\RCOPersist\RCOPcrateFiller.sqf"] remoteExec ["execVM",0];`
+`[[1,1,2,1,1,1,false],"RCOP\RCOPersist\RCOPcrateFiller.sqf"] remoteExec ["execVM",0];`
