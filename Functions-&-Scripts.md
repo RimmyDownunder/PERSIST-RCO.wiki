@@ -13,7 +13,7 @@ This script must be run in an scheduled environment. This will save the mission 
 
 
 ### Run the Detailed Load Script
-This will run the Detailed Load using PERSIST and update anything specified, such as vehicles status or player loadout. While this can be run at any time, if the vehicles have moved from their original starting position it will not affect them.
+This will run the Detailed Load using PERSIST and update anything specified, such as a vehicle's status or player loadout. While this can be run at any time, if the vehicles have moved from their original starting position it will not affect them.
 
 > **Arguments:**
 > 
