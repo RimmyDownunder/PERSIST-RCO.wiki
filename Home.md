@@ -4,6 +4,8 @@ A simple persistence module based system designed to bring the results of an ope
 
 [PERSIST Player Guide](https://docs.google.com/document/d/1v0KeSIm0z7he8TKRijVu3pxHv2iNm7hn64sSrrwlo_A/edit?usp=sharing)
 
+[PERSIST Demo Mission](https://mega.nz/file/qiwAyIIQ#81MCNRUlltzqGnwywrjRg5Jog1P6iURqdgMtQIBzxlo)
+
 The primary intention of PERSIST is for use as a story-making device to allow mission makers easily create long-running campaigns. In my case I combine this with the NR6 HAL mod to face a changing battle against an AI commander, but it could also be used for just about any type of operation - the first that come to mind are insurgent, COIN, humanitarian or post-apocalyptic operations.
 
 ## PERSIST CORE FEATURES:
