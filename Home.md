@@ -49,6 +49,7 @@ The map marker transferring utilizes a script originally written by Killhouse-Ki
 KP Cratefiller is a great script to use with persistence campaigns as it allows a logistics team to easily create and fill crates, even from templates. These crates can then be saved by PERSIST. [You can find that script here.](https://github.com/KillahPotatoes/KP-Cratefiller)
 
 ### Known Issues:
+- If you are having issues with modules, ensure you open them and press OK after placing, instead of just running the mission once placed. Video explaining this bug here: https://www.youtube.com/watch?v=yhApdbQaz9k&t=327s&ab_channel=RimmyJerryBeansMan
 - At the end of an operation, before you save, remove your earplugs and take out any crates from inside of vehicles. Earplugs that are in your ears will not save, and crates inside of vehicles may save but will save their actual location (that is, floating beneath the map) and thus won't actually be useable in the next operation.
 - Half-empty magazines may at times be loaded as fully-loaded magazines instead. This is unfortunately complex to fix for little gain, so I've decided to leave it. Enjoy your like, 10 extra bullets.
 - If a player saves their loadout without a vest, they will get an 'Error: creating weapon ItemCore with scope=private' popup when their gear loads. It won't actually affect anything or break anything, it's just part of the standard function setUnitLoadout and I don't believe I can fix it.
